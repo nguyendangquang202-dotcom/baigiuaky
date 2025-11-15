@@ -1,0 +1,669 @@
+/* CarGallery.module.css - Tìm kiếm đẹp, không menu */
+.galleryContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+/* Header - Chỉ còn title */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px 0;
+}
+
+.title {
+  color: white;
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Main Content */
+.mainContent {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+/* Search Section - Đẹp hơn */
+.searchSection {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.searchContainer {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.searchBox {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 18px 50px 18px 20px;
+  border: 2px solid #e1e5e9;
+  border-radius: 50px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: #667eea;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1), 0 6px 20px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.clearButton {
+  position: absolute;
+  right: 15px;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clearButton:hover {
+  background: #ff5252;
+  transform: scale(1.1);
+}
+
+.searchButton {
+  padding: 18px 35px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+  white-space: nowrap;
+}
+
+.searchButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Products Section */
+.productsSection {
+  margin-bottom: 50px;
+}
+
+.sectionTitle {
+  color: #2d3748;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+  position: relative;
+}
+
+.sectionTitle::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 10px auto;
+  border-radius: 2px;
+}
+
+.searchResult {
+  display: block;
+  font-size: 1rem;
+  color: #718096;
+  font-weight: normal;
+  margin-top: 10px;
+}
+
+/* Car Grid */
+.carGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.carCard {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.carCard:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.imageContainer {
+  height: 250px;
+  overflow: hidden;
+  position: relative;
+}
+
+.carImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.carCard:hover .carImage {
+  transform: scale(1.1);
+}
+
+.carInfo {
+  padding: 25px;
+}
+
+.carName {
+  color: #2d3748;
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.carDescription {
+  color: #718096;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.carPrice {
+  color: #e53e3e;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.carPrice::before {
+  content: "💰";
+  font-size: 1.2rem;
+}
+
+.addToCartButton {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #48bb78, #38a169);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.addToCartButton:hover {
+  background: linear-gradient(135deg, #38a169, #2f855a);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(72, 187, 120, 0.3);
+}
+
+/* Cart Section */
+.cartSection {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 20px;
+  padding: 40px;
+  margin-top: 40px;
+  color: white;
+}
+
+.cartSection .sectionTitle {
+  color: white;
+  margin-bottom: 30px;
+}
+
+.cartItems {
+  margin-bottom: 30px;
+}
+
+.cartItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  margin-bottom: 15px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cartItemInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+.cartItemName {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.cartItemPrice {
+  color: #fed7d7;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.removeButton {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.removeButton:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+.cartSummary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+  border-top: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.totalPrice {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.totalAmount {
+  color: #fed7d7;
+  font-size: 1.6rem;
+}
+
+.checkoutButton {
+  padding: 18px 35px;
+  background: white;
+  color: #667eea;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.checkoutButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* No Results & Empty States */
+.noResults,
+.emptyCart {
+  text-align: center;
+  padding: 60px 20px;
+  color: #a0aec0;
+  background: #f7fafc;
+  border-radius: 15px;
+  border: 2px dashed #e2e8f0;
+}
+
+.noResults p,
+.emptyCart p {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+/* Loading & Error Styles (giữ nguyên) */
+.loadingContainer {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+  border-radius: 20px;
+  margin: 20px 0;
+}
+
+.spinner {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #667eea;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.errorContainer {
+  text-align: center;
+  padding: 50px 30px;
+  background: white;
+  border-radius: 20px;
+  margin: 20px 0;
+  border-left: 5px solid #e53e3e;
+}
+
+.errorMessage {
+  color: #e53e3e;
+  font-size: 1.2rem;
+  margin: 20px 0;
+  font-weight: 500;
+}
+
+.troubleshooting {
+  text-align: left;
+  max-width: 500px;
+  margin: 25px auto;
+  background: #fff5f5;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #fed7d7;
+}
+
+.troubleshooting h4 {
+  color: #c53030;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.troubleshooting ul {
+  list-style: none;
+  padding: 0;
+}
+
+.troubleshooting li {
+  padding: 8px 0;
+  color: #2d3748;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.troubleshooting li::before {
+  content: "✅";
+}
+
+.retryButton {
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.retryButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .galleryContainer {
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .searchContainer {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .searchBox {
+    width: 100%;
+  }
+
+  .searchButton {
+    width: 100%;
+  }
+
+  .carGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .cartSummary {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .mainContent {
+    padding: 25px 20px;
+  }
+
+  .cartSection {
+    padding: 25px 20px;
+  }
+  /* Modal Styles - NHỎ GỌN */
+  .modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 15px;
+  }
+
+  .modalContent {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 100%;
+    position: relative;
+    animation: modalSlideIn 0.2s ease-out;
+  }
+
+  @keyframes modalSlideIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .closeButton {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+  }
+
+  .closeButton:hover {
+    background: rgba(0, 0, 0, 0.9);
+  }
+
+  .modalBody {
+    padding: 20px;
+  }
+
+  .modalImageContainer {
+    margin-bottom: 15px;
+  }
+
+  .modalImage {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  .modalDetails {
+    text-align: left;
+  }
+
+  .modalCarName {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 10px;
+    line-height: 1.3;
+  }
+
+  .detailSection {
+    margin-bottom: 12px;
+  }
+
+  .productDescription {
+    color: #666;
+    line-height: 1.4;
+    font-size: 0.9rem;
+    margin: 0;
+  }
+
+  .priceSection {
+    margin: 15px 0;
+  }
+
+  .productPrice {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #e74c3c;
+    display: block;
+  }
+
+  .modalFooter {
+    display: flex;
+    gap: 10px;
+    padding: 15px 20px;
+    border-top: 1px solid #eee;
+    background: #fafafa;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+  }
+
+  .primaryButton {
+    flex: 2;
+    padding: 10px 16px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+  }
+
+  .primaryButton:hover {
+    background: #0056b3;
+  }
+
+  .secondaryButton {
+    flex: 1;
+    padding: 10px 16px;
+    background: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+  }
+
+  .secondaryButton:hover {
+    background: #545b62;
+  }
+
+  /* Mobile Responsive */
+  @media (max-width: 480px) {
+    .modalContent {
+      max-width: 350px;
+    }
+
+    .modalBody {
+      padding: 15px;
+    }
+
+    .modalImage {
+      height: 150px;
+    }
+
+    .modalCarName {
+      font-size: 1.1rem;
+    }
+
+    .productPrice {
+      font-size: 1.2rem;
+    }
+  }
+}
